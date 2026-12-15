@@ -1,0 +1,4 @@
+Variable,Minimum,Maximum,Mean,Zero Values,Negative Values
+price,0.85,6735.0,120.65373901464713,0,0
+freight_value,0.0,409.68,19.990319928983578,383,0
+payment_value,0.0,13664.08,154.10038041699556,9,0

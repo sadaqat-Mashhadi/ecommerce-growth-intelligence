@@ -1,0 +1,7 @@
+Child Table,Parent Table,Foreign Key,Total Records,Null Foreign Keys,Unmatched Records
+orders,customers,customer_id,99441,0,0
+order_items,orders,order_id,112650,0,0
+order_items,products,product_id,112650,0,0
+order_items,sellers,seller_id,112650,0,0
+order_payments,orders,order_id,103886,0,0
+order_reviews,orders,order_id,99224,0,0

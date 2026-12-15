@@ -1,0 +1,14 @@
+Dataset,Variable,Data Type,Non-Null Count,Missing Count,Missing %,Unique Values
+order_reviews,review_comment_title,str,11568,87656,88.34,4527
+order_reviews,review_comment_message,str,40977,58247,58.7,36159
+orders,order_delivered_customer_date,str,96476,2965,2.98,95664
+products,product_name_lenght,float64,32341,610,1.85,66
+products,product_category_name,str,32341,610,1.85,73
+products,product_description_lenght,float64,32341,610,1.85,2960
+products,product_photos_qty,float64,32341,610,1.85,19
+orders,order_delivered_carrier_date,str,97658,1783,1.79,81018
+orders,order_approved_at,str,99281,160,0.16,90733
+products,product_weight_g,float64,32949,2,0.01,2204
+products,product_length_cm,float64,32949,2,0.01,99
+products,product_height_cm,float64,32949,2,0.01,102
+products,product_width_cm,float64,32949,2,0.01,95

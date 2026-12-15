@@ -1,0 +1,10 @@
+Dataset,Observations,Variables,Missing Values,Duplicate Rows,Memory (MB),Missing %,Duplicate %
+customers,99441,5,0,0,11.03,0.0,0.0
+geolocation,1000163,5,0,261831,50.12,0.0,26.18
+order_items,112650,7,0,0,18.37,0.0,0.0
+order_payments,103886,5,0,0,8.11,0.0,0.0
+order_reviews,99224,7,145903,0,17.84,21.01,0.0
+orders,99441,8,4908,0,21.95,0.62,0.0
+products,32951,9,2448,0,3.73,0.83,0.0
+sellers,3095,4,0,0,0.22,0.0,0.0
+product_category_name_translation,71,2,0,0,0.0,0.0,0.0

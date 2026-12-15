@@ -1,0 +1,6 @@
+Validation Rule,Violations
+Approval before purchase,0
+Carrier delivery before approval,1359
+Customer delivery before carrier,23
+Customer delivery before purchase,0
+Estimated delivery before purchase date,0
