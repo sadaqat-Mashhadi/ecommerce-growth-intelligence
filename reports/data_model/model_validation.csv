@@ -1,0 +1,13 @@
+Validation Rule,Passed
+Order count preserved,True
+Item count preserved,True
+Order key uniqueness,True
+Item key uniqueness,True
+Order-level merchandise sales preserved,True
+Item-level merchandise sales preserved,True
+Freight totals preserved,True
+Payment totals preserved,True
+Customer integrity,True
+Product integrity,True
+Seller integrity,True
+Calendar integrity,True

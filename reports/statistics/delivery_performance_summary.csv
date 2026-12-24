@@ -1,0 +1,13 @@
+Metric,Value
+Total orders,99441.0
+Delivered orders,96478.0
+Valid delivery durations,96470.0
+Valid delivery comparisons,96470.0
+Late deliveries,6534.0
+On-time or early deliveries,89936.0
+Late delivery rate (%),6.7730900798175595
+Mean delivery days,12.558217098051976
+Median delivery days,10.217476851851853
+Delivery duration CV (%),76.01522018128047
+Delivery duration IQR,8.953978587962965
+Unique customer identities,96096.0

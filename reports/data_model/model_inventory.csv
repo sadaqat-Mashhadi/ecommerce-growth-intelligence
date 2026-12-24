@@ -1,0 +1,7 @@
+Table,Rows,Columns,Memory_MB
+fact_orders,99441,49,42.5
+fact_order_items,112650,11,24.2
+dim_customers,99441,5,11.51
+dim_products,32951,13,5.11
+dim_sellers,3095,4,0.24
+dim_date,774,11,0.06
